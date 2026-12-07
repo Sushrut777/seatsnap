@@ -1,0 +1,9 @@
+# Uploaded event posters are user data, not source code
+uploads/poster_*
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
